@@ -18,6 +18,7 @@ Una vez que se visualiza la pregunta, empieza un contador en decremento que simb
 ``
 
 En el juego se ocupan sonidos e imágenes para el aspecto audiovisual del entorno y los personajes, lo cual emplea el elemento PyQT.
+
 ``
 
 Se empleó el elemento I2C para el uso de la pantalla OLED, en la cual se imprime las vidas restantes del jugador, representados por corazones. Desde que empieza el juego se imprimen todo el tiempo tres corazones, al momento que se falla una pregunta se imprimen ahora dos corazones, luego uno y si falla otra vez, ya no se imprime ninguno y se pierde el juego.
